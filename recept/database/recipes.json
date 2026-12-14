@@ -1,0 +1,1648 @@
+[
+  {
+    "category": "breakfast",
+    "title": "Омлет с томатами",
+    "slug": "omelet-tomatoes",
+    "minutes": 15,
+    "image": "/assets/photos/eggs.webp",
+    "description": "Нежный омлет с сочными томатами для неспешного утра.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яйцо",
+        "amount": 4.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "молоко",
+        "amount": 80.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Вымойте томаты и нарежьте кубиками. Взбейте яйца с молоком и солью.",
+      "Растопите масло на сковороде. Прогрейте томаты 2–3 минуты.",
+      "Залейте яичной смесью и готовьте под крышкой на слабом огне 7–9 минут до полного схватывания яиц."
+    ]
+  },
+  {
+    "category": "breakfast",
+    "title": "Овсянка с бананом",
+    "slug": "banana-oatmeal",
+    "minutes": 12,
+    "image": "/assets/photos/breakfast.webp",
+    "description": "Тёплая каша с бананом и щепоткой корицы.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "овсяные хлопья",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "молоко",
+        "amount": 350.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "банан",
+        "amount": 1.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 100.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "корица",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Соедините молоко и воду в кастрюле, доведите до слабого кипения.",
+      "Всыпьте хлопья и варите 5–8 минут, помешивая; уточните время на упаковке.",
+      "Добавьте нарезанный банан. По желанию посыпьте корицей и подавайте."
+    ]
+  },
+  {
+    "category": "breakfast",
+    "title": "Сырники со сметаной",
+    "slug": "syrniki",
+    "minutes": 25,
+    "image": "/assets/photos/breakfast.webp",
+    "description": "Золотистые сырники с мягкой творожной серединкой.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "творог",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "яйцо",
+        "amount": 1.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "мука",
+        "amount": 50.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сметана",
+        "amount": 60.0,
+        "unit": "г",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Разомните творог, смешайте с яйцом, сахаром и 35 г муки.",
+      "Сформируйте небольшие сырники, обваляйте в оставшейся муке.",
+      "Обжарьте на масле по 4–5 минут с каждой стороны на умеренном огне, затем прогрейте под крышкой. Подавайте со сметаной по желанию."
+    ]
+  },
+  {
+    "category": "breakfast",
+    "title": "Тост с авокадо",
+    "slug": "avocado-toast",
+    "minutes": 10,
+    "image": "/assets/photos/green-salad.webp",
+    "description": "Хрустящий хлеб, спелое авокадо и немного лимона.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "хлеб",
+        "amount": 4.0,
+        "unit": "ломтика",
+        "is_required": true
+      },
+      {
+        "name": "авокадо",
+        "amount": 1.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "лимон",
+        "amount": 0.25,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Подсушите хлеб в тостере или на сухой сковороде.",
+      "Разомните мякоть авокадо с лимонным соком и солью.",
+      "Намажьте на горячие тосты и подавайте сразу."
+    ]
+  },
+  {
+    "category": "breakfast",
+    "title": "Яичница со шпинатом",
+    "slug": "spinach-eggs",
+    "minutes": 10,
+    "image": "/assets/photos/eggs.webp",
+    "description": "Быстрый завтрак из яиц и свежей зелени.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яйцо",
+        "amount": 4.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "шпинат",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте шпинат, удалите грубые стебли.",
+      "Разогрейте масло и припустите шпинат 1–2 минуты.",
+      "Добавьте яйца и соль. Готовьте под крышкой до полного схватывания белка и желтка."
+    ]
+  },
+  {
+    "category": "soups",
+    "title": "Тыквенный крем-суп",
+    "slug": "pumpkin-soup",
+    "minutes": 35,
+    "image": "/assets/photos/soup.webp",
+    "description": "Бархатный суп с тыквой и сливками.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "тыква",
+        "amount": 500.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лук",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сливки",
+        "amount": 100.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 500.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Очистите тыкву и лук, нарежьте небольшими кусочками.",
+      "Прогрейте лук на масле, добавьте тыкву и воду. Варите 20 минут до мягкости.",
+      "Измельчите погружным блендером. Добавьте сливки и соль, прогрейте без бурного кипения."
+    ]
+  },
+  {
+    "category": "soups",
+    "title": "Чечевичный суп",
+    "slug": "lentil-soup",
+    "minutes": 35,
+    "image": "/assets/photos/soup.webp",
+    "description": "Сытный суп из красной чечевицы и овощей.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "чечевица",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "морковь",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лук",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 900.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте чечевицу. Лук и морковь измельчите.",
+      "Прогрейте овощи на масле 5 минут. Добавьте томаты, чечевицу и воду.",
+      "Варите 20–25 минут до мягкости чечевицы. Посолите и подавайте."
+    ]
+  },
+  {
+    "category": "soups",
+    "title": "Куриный суп с рисом",
+    "slug": "chicken-rice-soup",
+    "minutes": 40,
+    "image": "/assets/photos/soup.webp",
+    "description": "Домашний суп с курицей, рисом и овощами.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "куриное филе",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "рис",
+        "amount": 60.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "морковь",
+        "amount": 80.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "картофель",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 1100.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Нарежьте курицу и залейте водой. После закипания снимите пену и варите 15 минут.",
+      "Добавьте промытый рис, нарезанный картофель и морковь.",
+      "Варите ещё 20 минут до готовности риса, овощей и курицы. Посолите; температура в центре курицы должна достигать 74 °C."
+    ]
+  },
+  {
+    "category": "soups",
+    "title": "Грибной суп",
+    "slug": "mushroom-soup",
+    "minutes": 35,
+    "image": "/assets/photos/soup.webp",
+    "description": "Ароматный суп с шампиньонами и картофелем.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "шампиньоны",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "картофель",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лук",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 900.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Нарежьте грибы, лук и картофель.",
+      "Обжарьте лук и грибы на масле 7 минут.",
+      "Добавьте воду и картофель. Варите 20 минут до мягкости картофеля, посолите."
+    ]
+  },
+  {
+    "category": "soups",
+    "title": "Суп из брокколи",
+    "slug": "broccoli-soup",
+    "minutes": 25,
+    "image": "/assets/photos/soup.webp",
+    "description": "Простой зелёный крем-суп со сливками.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "брокколи",
+        "amount": 400.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "картофель",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сливки",
+        "amount": 100.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 600.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Нарежьте картофель и варите в воде 12 минут.",
+      "Добавьте брокколи и варите ещё 7–8 минут.",
+      "Измельчите блендером, добавьте сливки и соль. Прогрейте и подавайте."
+    ]
+  },
+  {
+    "category": "main-dishes",
+    "title": "Паста с томатами",
+    "slug": "tomato-pasta",
+    "minutes": 20,
+    "image": "/assets/photos/pasta.webp",
+    "description": "Паста в томатном соусе с чесноком и базиликом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "макароны",
+        "amount": 180.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "чеснок",
+        "amount": 2.0,
+        "unit": "зубчика",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 2000.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      },
+      {
+        "name": "базилик",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Вскипятите подсоленную воду и сварите пасту по инструкции на упаковке.",
+      "Прогрейте чеснок на масле 30 секунд, добавьте нарезанные томаты и тушите 8–10 минут.",
+      "Смешайте пасту с соусом, при необходимости добавьте немного воды от варки. Базилик добавьте по желанию."
+    ]
+  },
+  {
+    "category": "main-dishes",
+    "title": "Курица с рисом",
+    "slug": "chicken-rice",
+    "minutes": 35,
+    "image": "/assets/photos/chicken.webp",
+    "description": "Ужин на одной сковороде с курицей и рисом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "куриное филе",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "рис",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "морковь",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лук",
+        "amount": 80.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 350.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Нарежьте курицу, морковь и лук. Рис промойте.",
+      "Обжарьте курицу и овощи на масле 7 минут.",
+      "Добавьте рис, воду и соль. Готовьте под крышкой 20–25 минут до готовности риса и курицы; центр курицы — не ниже 74 °C."
+    ]
+  },
+  {
+    "category": "main-dishes",
+    "title": "Гречка с грибами",
+    "slug": "buckwheat-mushrooms",
+    "minutes": 30,
+    "image": "/assets/photos/grain-bowl.webp",
+    "description": "Рассыпчатая гречка с обжаренными шампиньонами.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "гречка",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "шампиньоны",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лук",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 350.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте гречку, залейте водой и варите под крышкой 20 минут.",
+      "Обжарьте нарезанный лук и грибы на масле до испарения жидкости.",
+      "Смешайте с готовой гречкой, посолите и прогрейте 2 минуты."
+    ]
+  },
+  {
+    "category": "main-dishes",
+    "title": "Запечённые овощи",
+    "slug": "roasted-vegetables",
+    "minutes": 40,
+    "image": "/assets/photos/vegetables.webp",
+    "description": "Картофель, кабачок и перец с румяными краями.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "картофель",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "кабачок",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "болгарский перец",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 25.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 200 °C. Нарежьте овощи примерно одинаковыми кусочками.",
+      "Перемешайте с маслом и солью, выложите одним слоем.",
+      "Запекайте 30–35 минут, один раз перемешав. Проверьте мягкость картофеля."
+    ]
+  },
+  {
+    "category": "main-dishes",
+    "title": "Рис с фасолью",
+    "slug": "rice-beans",
+    "minutes": 30,
+    "image": "/assets/photos/grain-bowl.webp",
+    "description": "Яркий рис с фасолью, томатами и перцем.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "рис",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "фасоль консервированная",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "болгарский перец",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 350.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте рис. Перец нарежьте и прогрейте на масле.",
+      "Добавьте рис, воду, томаты и соль. Готовьте под крышкой 18–20 минут.",
+      "Промойте фасоль, добавьте к рису и прогрейте ещё 5 минут."
+    ]
+  },
+  {
+    "category": "salads",
+    "title": "Салат с томатами и фетой",
+    "slug": "tomato-feta-salad",
+    "minutes": 10,
+    "image": "/assets/photos/salad.webp",
+    "description": "Сочные овощи, мягкая фета и простая лимонная заправка.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "томат",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "огурец",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "фета",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лимон",
+        "amount": 0.25,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Вымойте и нарежьте томаты и огурец.",
+      "Добавьте раскрошенную фету.",
+      "Заправьте маслом и лимонным соком, аккуратно перемешайте. Соль добавляйте только при необходимости."
+    ]
+  },
+  {
+    "category": "salads",
+    "title": "Салат с нутом",
+    "slug": "chickpea-salad",
+    "minutes": 15,
+    "image": "/assets/photos/green-salad.webp",
+    "description": "Хрустящий салат с нутом и свежими овощами.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "нут консервированный",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "огурец",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лимон",
+        "amount": 0.25,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте нут и дайте воде стечь.",
+      "Нарежьте огурец и томаты.",
+      "Смешайте, добавьте масло, лимонный сок и соль. Подавайте сразу."
+    ]
+  },
+  {
+    "category": "salads",
+    "title": "Капустный салат",
+    "slug": "cabbage-salad",
+    "minutes": 15,
+    "image": "/assets/photos/green-salad.webp",
+    "description": "Свежая капуста с морковью и лимонной заправкой.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "капуста",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "морковь",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лимон",
+        "amount": 0.25,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Тонко нашинкуйте капусту и слегка разомните с солью.",
+      "Морковь натрите на крупной тёрке.",
+      "Смешайте овощи с маслом и лимонным соком. Оставьте на 5 минут."
+    ]
+  },
+  {
+    "category": "salads",
+    "title": "Салат из огурцов и яиц",
+    "slug": "cucumber-egg-salad",
+    "minutes": 20,
+    "image": "/assets/photos/salad.webp",
+    "description": "Простой салат со сметанной заправкой.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яйцо",
+        "amount": 3.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "огурец",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сметана",
+        "amount": 60.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 700.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      },
+      {
+        "name": "укроп",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Сварите яйца вкрутую: 10 минут после закипания. Остудите под холодной водой.",
+      "Нарежьте очищенные яйца и огурцы.",
+      "Добавьте сметану и соль, перемешайте. Укроп добавьте по желанию."
+    ]
+  },
+  {
+    "category": "salads",
+    "title": "Салат со свёклой",
+    "slug": "beet-salad",
+    "minutes": 15,
+    "image": "/assets/photos/beet-salad.webp",
+    "description": "Варёная свёкла с грецким орехом и йогуртом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "свёкла варёная",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "орех",
+        "amount": 40.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "йогурт",
+        "amount": 60.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "чеснок",
+        "amount": 1.0,
+        "unit": "зубчик",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Натрите готовую варёную свёклу.",
+      "Измельчите орехи и чеснок.",
+      "Смешайте с йогуртом и солью. Указанное время не включает предварительную варку свёклы: используется готовая."
+    ]
+  },
+  {
+    "category": "snacks",
+    "title": "Рулеты из лаваша",
+    "slug": "lavash-rolls",
+    "minutes": 15,
+    "image": "/assets/photos/bowl.webp",
+    "description": "Тёплый лаваш с расплавленным сыром и томатами.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "лаваш",
+        "amount": 120.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сыр",
+        "amount": 120.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Натрите сыр, томат нарежьте мелкими кубиками.",
+      "Распределите начинку по лавашу и сверните плотно.",
+      "Обжарьте на слегка смазанной сковороде по 3 минуты с каждой стороны."
+    ]
+  },
+  {
+    "category": "snacks",
+    "title": "Брускетта с томатами",
+    "slug": "bruschetta",
+    "minutes": 15,
+    "image": "/assets/photos/vegetables.webp",
+    "description": "Хрустящий хлеб с томатами и чесноком.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "хлеб",
+        "amount": 4.0,
+        "unit": "ломтика",
+        "is_required": true
+      },
+      {
+        "name": "томат",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "чеснок",
+        "amount": 1.0,
+        "unit": "зубчик",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 15.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      },
+      {
+        "name": "базилик",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Подсушите хлеб на сухой сковороде.",
+      "Нарежьте томаты, смешайте с маслом, чесноком и солью.",
+      "Выложите начинку на хлеб непосредственно перед подачей. По желанию добавьте базилик."
+    ]
+  },
+  {
+    "category": "snacks",
+    "title": "Хумус",
+    "slug": "hummus",
+    "minutes": 15,
+    "image": "/assets/photos/hummus.webp",
+    "description": "Нежная закуска из готового нута с кунжутом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "нут консервированный",
+        "amount": 300.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "кунжут",
+        "amount": 30.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "лимон",
+        "amount": 0.5,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "чеснок",
+        "amount": 1.0,
+        "unit": "зубчик",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 50.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Подсушите кунжут на сухой сковороде 2 минуты.",
+      "Промойте нут. Измельчите в блендере вместе с кунжутом, чесноком и лимонным соком.",
+      "Добавьте масло, воду и соль. Взбейте до гладкости, регулируя густоту водой."
+    ]
+  },
+  {
+    "category": "snacks",
+    "title": "Картофельные дольки",
+    "slug": "potato-wedges",
+    "minutes": 40,
+    "image": "/assets/photos/vegetables.webp",
+    "description": "Хрустящие картофельные дольки из духовки.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "картофель",
+        "amount": 500.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 25.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "паприка",
+        "amount": 1.0,
+        "unit": "ч. л.",
+        "is_required": true
+      },
+      {
+        "name": "соль",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 210 °C. Картофель хорошо вымойте и нарежьте дольками.",
+      "Обсушите, смешайте с маслом, паприкой и солью.",
+      "Запекайте 30–35 минут до мягкости внутри, перевернув в середине приготовления."
+    ]
+  },
+  {
+    "category": "snacks",
+    "title": "Сырные гренки",
+    "slug": "cheese-toast",
+    "minutes": 12,
+    "image": "/assets/photos/breakfast.webp",
+    "description": "Горячие гренки с сыром и яйцом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "хлеб",
+        "amount": 4.0,
+        "unit": "ломтика",
+        "is_required": true
+      },
+      {
+        "name": "сыр",
+        "amount": 80.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "яйцо",
+        "amount": 1.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "молоко",
+        "amount": 40.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Смешайте яйцо, молоко и натёртый сыр.",
+      "Распределите массу по хлебу.",
+      "Готовьте на сковороде с маслом под крышкой до расплавления сыра и полного схватывания яйца, около 7–8 минут."
+    ]
+  },
+  {
+    "category": "desserts",
+    "title": "Яблочная шарлотка",
+    "slug": "apple-charlotte",
+    "minutes": 55,
+    "image": "/assets/photos/apple-cake.webp",
+    "description": "Домашний пирог с яблоками и воздушным тестом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яблоко",
+        "amount": 350.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "яйцо",
+        "amount": 3.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "мука",
+        "amount": 120.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 100.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 180 °C. Смажьте небольшую форму маслом, разложите нарезанные яблоки.",
+      "Взбейте яйца с сахаром 5 минут. Аккуратно вмешайте муку.",
+      "Залейте яблоки тестом и выпекайте 35–40 минут. Проверьте готовность сухой шпажкой."
+    ]
+  },
+  {
+    "category": "desserts",
+    "title": "Творожный десерт с ягодами",
+    "slug": "berry-quark",
+    "minutes": 10,
+    "image": "/assets/photos/dessert.webp",
+    "description": "Творожный крем с ягодами без выпечки.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "творог",
+        "amount": 250.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "йогурт",
+        "amount": 120.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "ягоды",
+        "amount": 150.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "мёд",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Вымойте и обсушите свежие ягоды.",
+      "Взбейте творог с йогуртом и мёдом до кремовой консистенции.",
+      "Разложите крем и ягоды слоями в стаканы. Храните в холодильнике до подачи."
+    ]
+  },
+  {
+    "category": "desserts",
+    "title": "Банановое печенье",
+    "slug": "banana-cookies",
+    "minutes": 30,
+    "image": "/assets/photos/cookies.webp",
+    "description": "Мягкое печенье из банана и овсяных хлопьев.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "банан",
+        "amount": 2.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "овсяные хлопья",
+        "amount": 130.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "корица",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 180 °C. Разомните спелые бананы.",
+      "Смешайте с хлопьями и по желанию корицей. Дайте постоять 5 минут.",
+      "Сформируйте небольшие лепёшки на пергаменте. Выпекайте 18–20 минут."
+    ]
+  },
+  {
+    "category": "desserts",
+    "title": "Шоколадный кекс",
+    "slug": "chocolate-cake",
+    "minutes": 40,
+    "image": "/assets/photos/chocolate-cake.webp",
+    "description": "Небольшой шоколадный кекс к чаю.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "мука",
+        "amount": 120.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "какао",
+        "amount": 25.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "яйцо",
+        "amount": 2.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 80.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "молоко",
+        "amount": 100.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "масло",
+        "amount": 50.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "разрыхлитель",
+        "amount": 5.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 180 °C. Взбейте яйца с сахаром.",
+      "Добавьте молоко и растопленное масло, затем муку, какао и разрыхлитель.",
+      "Переложите в небольшую форму и выпекайте 25–30 минут. Проверьте сухой шпажкой."
+    ]
+  },
+  {
+    "category": "desserts",
+    "title": "Запечённые яблоки",
+    "slug": "baked-apples",
+    "minutes": 30,
+    "image": "/assets/photos/dessert.webp",
+    "description": "Тёплые яблоки с мёдом и орехами.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яблоко",
+        "amount": 2.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "мёд",
+        "amount": 30.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "орех",
+        "amount": 30.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "корица",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 180 °C. Удалите сердцевину яблок, не прорезая дно.",
+      "Наполните мёдом и измельчёнными орехами. По желанию добавьте корицу.",
+      "Запекайте 20–25 минут до мягкости. Немного остудите перед подачей."
+    ]
+  },
+  {
+    "category": "drinks",
+    "title": "Домашний лимонад",
+    "slug": "lemonade",
+    "minutes": 10,
+    "image": "/assets/photos/lemonade.webp",
+    "description": "Освежающий лимонад с мятой.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "лимон",
+        "amount": 1.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 700.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 40.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "мята",
+        "amount": 10.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Растворите сахар в 100 мл тёплой воды.",
+      "Выжмите сок лимона, соедините с сиропом и оставшейся прохладной водой.",
+      "Добавьте вымытую мяту, перемешайте. Подавайте охлаждённым."
+    ]
+  },
+  {
+    "category": "drinks",
+    "title": "Банановый смузи",
+    "slug": "banana-smoothie",
+    "minutes": 5,
+    "image": "/assets/photos/smoothies.webp",
+    "description": "Густой смузи с бананом и йогуртом.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "банан",
+        "amount": 2.0,
+        "unit": "шт",
+        "is_required": true
+      },
+      {
+        "name": "йогурт",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "молоко",
+        "amount": 150.0,
+        "unit": "мл",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Очистите бананы и нарежьте.",
+      "Сложите бананы, йогурт и молоко в блендер.",
+      "Взбейте до однородности и сразу разлейте по стаканам."
+    ]
+  },
+  {
+    "category": "drinks",
+    "title": "Ягодный морс",
+    "slug": "berry-mors",
+    "minutes": 20,
+    "image": "/assets/photos/lemonade.webp",
+    "description": "Домашний ягодный напиток.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ягоды",
+        "amount": 200.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 800.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 40.0,
+        "unit": "г",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Промойте ягоды и разомните.",
+      "Залейте водой, доведите до кипения и варите 5 минут.",
+      "Добавьте сахар, перемешайте и процедите. Остудите перед подачей."
+    ]
+  },
+  {
+    "category": "drinks",
+    "title": "Какао на молоке",
+    "slug": "hot-cocoa",
+    "minutes": 10,
+    "image": "/assets/photos/smoothies.webp",
+    "description": "Горячий шоколадный напиток из какао.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "молоко",
+        "amount": 450.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "какао",
+        "amount": 20.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 25.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 50.0,
+        "unit": "мл",
+        "is_required": true
+      }
+    ],
+    "steps": [
+      "Смешайте какао с сахаром и водой до однородной пасты.",
+      "Постепенно добавьте молоко, размешивая венчиком.",
+      "Нагрейте до первых пузырьков и проварите 1 минуту на слабом огне. Подавайте тёплым."
+    ]
+  },
+  {
+    "category": "drinks",
+    "title": "Яблочный компот",
+    "slug": "apple-compote",
+    "minutes": 25,
+    "image": "/assets/photos/lemonade.webp",
+    "description": "Простой компот из свежих яблок.",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "яблоко",
+        "amount": 350.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "вода",
+        "amount": 900.0,
+        "unit": "мл",
+        "is_required": true
+      },
+      {
+        "name": "сахар",
+        "amount": 40.0,
+        "unit": "г",
+        "is_required": true
+      },
+      {
+        "name": "корица",
+        "amount": null,
+        "unit": "по вкусу",
+        "is_required": false
+      }
+    ],
+    "steps": [
+      "Вымойте яблоки, удалите сердцевины и нарежьте.",
+      "Вскипятите воду, добавьте яблоки и сахар.",
+      "Варите 12–15 минут. По желанию добавьте корицу, дайте настояться под крышкой."
+    ]
+  }
+]
